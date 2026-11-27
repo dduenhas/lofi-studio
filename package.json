@@ -1,0 +1,52 @@
+{
+  "name": "lofi-studio",
+  "productName": "Lo-Fi Studio",
+  "version": "1.0.0",
+  "description": "Gerador de músicas lo-fi hip-hop com IA musical (Maestro), templates, banco de beats e exportação WAV.",
+  "main": "main.js",
+  "author": "Lo-Fi Studio",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "test": "node test/run-tests.js",
+    "test:ui": "node test/ui-flow.js",
+    "test:electron": "xvfb-run -a electron --no-sandbox test/electron-smoke.js",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0",
+    "node-web-audio-api": "^0.21.0",
+    "playwright": "^1.48.0"
+  },
+  "build": {
+    "appId": "com.lofistudio.app",
+    "productName": "Lo-Fi Studio",
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*",
+      "package.json"
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ],
+      "category": "public.app-category.music"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "Audio"
+    }
+  }
+}
