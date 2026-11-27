@@ -65,8 +65,8 @@ Arquivos na página de [**releases**](https://github.com/dduenhas/lofi-studio/re
 
 | Arquivo | Tamanho | Para quê |
 |---|---|---|
-| `Lo-Fi Studio Setup 1.0.0.exe` | 82,1 MB | Instalador para Windows (instala **por usuário**, sem pedir senha de administrador) |
-| `Lo-Fi Studio 1.0.0.exe` | 81,8 MB | Versão portátil: roda sem instalar, direto do pendrive se quiser |
+| `Lo-Fi Studio Setup 1.0.0.exe` | 82,4 MB | Instalador para Windows (instala **por usuário**, sem pedir senha de administrador) |
+| `Lo-Fi Studio 1.0.0.exe` | 82,1 MB | Versão portátil: roda sem instalar, direto do pendrive se quiser |
 
 > [!WARNING]
 > **O Windows vai avisar que o app é "desconhecido" (SmartScreen).** Isso acontece porque o executável **não é assinado com certificado digital** — um certificado de code signing custa dinheiro e este é um projeto independente. O aviso é sobre a *falta de assinatura*, não sobre um vírus encontrado.
@@ -77,7 +77,7 @@ Arquivos na página de [**releases**](https://github.com/dduenhas/lofi-studio/re
 >
 > ```powershell
 > Get-FileHash "Lo-Fi Studio Setup 1.0.0.exe" -Algorithm SHA256
-> # ad54db29b4aa74c76a942846c032fe39a1190b98d75f59d672507bce9ba94229
+> # 3a5d9fc6387feffaf9ed5a5f9e8f9c4ed4c47c8e73b8908993dae05f80c082af
 > ```
 
 O app não faz nenhuma chamada de rede: depois de aberto, você pode desligar o wi-fi e continuar usando. O instalador cria atalho no Menu Iniciar e na Área de Trabalho, e pode ser removido por *Configurações → Aplicativos*.
