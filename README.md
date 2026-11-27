@@ -65,8 +65,8 @@ Arquivos na página de [**releases**](https://github.com/dduenhas/lofi-studio/re
 
 | Arquivo | Tamanho | Para quê |
 |---|---|---|
-| `Lo-Fi Studio Setup 1.0.0.exe` | 82,4 MB | Instalador para Windows (instala **por usuário**, sem pedir senha de administrador) |
-| `Lo-Fi Studio 1.0.0.exe` | 82,1 MB | Versão portátil: roda sem instalar, direto do pendrive se quiser |
+| [`Lo-Fi-Studio-Setup-1.0.0.exe`](https://github.com/dduenhas/lofi-studio/releases/download/v1.0.0/Lo-Fi-Studio-Setup-1.0.0.exe) | 82,4 MB | Instalador para Windows (instala **por usuário**, sem pedir senha de administrador) |
+| [`Lo-Fi-Studio-1.0.0.exe`](https://github.com/dduenhas/lofi-studio/releases/download/v1.0.0/Lo-Fi-Studio-1.0.0.exe) | 82,1 MB | Versão portátil: roda sem instalar, direto do pendrive se quiser |
 
 > [!WARNING]
 > **O Windows vai avisar que o app é "desconhecido" (SmartScreen).** Isso acontece porque o executável **não é assinado com certificado digital** — um certificado de code signing custa dinheiro e este é um projeto independente. O aviso é sobre a *falta de assinatura*, não sobre um vírus encontrado.
@@ -76,7 +76,7 @@ Arquivos na página de [**releases**](https://github.com/dduenhas/lofi-studio/re
 > Para conferir que o arquivo baixado é o mesmo que foi publicado:
 >
 > ```powershell
-> Get-FileHash "Lo-Fi Studio Setup 1.0.0.exe" -Algorithm SHA256
+> Get-FileHash "Lo-Fi-Studio-Setup-1.0.0.exe" -Algorithm SHA256
 > # 3a5d9fc6387feffaf9ed5a5f9e8f9c4ed4c47c8e73b8908993dae05f80c082af
 > ```
 
